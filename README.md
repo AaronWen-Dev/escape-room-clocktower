@@ -1,8 +1,8 @@
 # escape-room-clocktower
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--escape--room--game-blue)](https://make.fun/c/best-escape-room-game-20261221-1600?ref=xwv3ymc0)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![play](https://img.shields.io/badge/play-in%20your%20browser-orange)](#run-it)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/AaronWen-Dev/escape-room-clocktower/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/AaronWen-Dev/escape-room-clocktower/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 **The Clocktower Keeper** — an escape room game in one lamplit room, entered in
 make.fun's [best-escape-room-game-20261221-1600](https://make.fun/c/best-escape-room-game-20261221-1600?ref=xwv3ymc0)
